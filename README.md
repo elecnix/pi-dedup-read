@@ -1,6 +1,6 @@
 # pi-dedup-read
 
-**pi extension** — deduplicates the `read` tool by content hash.  
+**pi extension** — deduplicates the `read` tool by content hash.
 When an agent re-reads a file whose content has not changed since the last
 read, a token-efficient one-liner is returned instead of the full file
 content.
