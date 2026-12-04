@@ -1,5 +1,9 @@
 name: review
 
+# Re-registered 2026-12-04: pull_request_target runs for this workflow ended in
+# startup_failure with no jobs, while the identical file ran in sibling
+# repositories. Editing the file asks GitHub to rebuild its registration.
+
 # One shape across the fleet. The endpoint, the model and the structured-output
 # mode are repository variables, so retargeting this repository is three
 # variable edits and never a workflow edit; the credential is one secret. The
